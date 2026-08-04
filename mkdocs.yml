@@ -1,9 +1,9 @@
 # Update site_name, site_url, repo_url, and repo_name for each new repository.
-site_name: Documentation Hub
-site_description: Overview and setup documentation for this project.
-site_url: https://cloud2br-msftlearninghub.github.io/org-repo-template/
-repo_url: https://github.com/Cloud2BR-MSFTLearningHub/org-repo-template
-repo_name: Cloud2BR-MSFTLearningHub/org-repo-template
+site_name: Microsoft Security Copilot Setup and Overview Hub
+site_description: Detailed setup and operations guidance for Microsoft Security Copilot across standalone and embedded experiences.
+site_url: https://cloud2br-msftlearninghub.github.io/Security-Copilot-Overview/
+repo_url: https://github.com/Cloud2BR-MSFTLearningHub/Security-Copilot-Overview
+repo_name: Cloud2BR-MSFTLearningHub/Security-Copilot-Overview
 docs_dir: docs
 site_dir: site
 copyright: Copyright &copy; 2026 <a href="https://github.com/Cloud2BR-MSFTLearningHub" target="_blank" rel="noopener">Cloud2BR OSS - Learning Hub</a>
@@ -46,3 +46,17 @@ extra:
 nav:
   - Home: index.md
   - Overview: overview.md
+  - Foundation:
+    - Architecture and Experiences: foundation/architecture-and-experiences.md
+    - Licensing and Capacity Models: foundation/licensing-and-capacity-models.md
+    - Roles and Access Model: foundation/roles-and-access-model.md
+  - Implementation:
+    - Getting Started Paths: implementation/getting-started-paths.md
+    - Manual Onboarding and Workspace Setup: implementation/manual-onboarding-and-workspace-setup.md
+    - Embedded Experiences Across Products: implementation/embedded-experiences-across-products.md
+  - Governance:
+    - Plugins and Integration Governance: govern/plugins-and-integration-governance.md
+    - Promptbooks, Agents, and Workflow Design: govern/promptbooks-agents-and-workflows.md
+  - Operations:
+    - Usage Monitoring and SCU (Security Compute Unit) Management: operations/usage-monitoring-and-scu-management.md
+    - Support and Incident Model: operations/support-and-incident-model.md
