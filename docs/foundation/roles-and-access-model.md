@@ -13,6 +13,7 @@ Last updated: 2026-08-04
 <summary>References</summary>
 
 - [Manual onboarding](https://learn.microsoft.com/en-us/copilot/security/manual-onboarding)
+- [Security Copilot authentication and roles](https://learn.microsoft.com/en-us/copilot/security/authentication)
 - [Contact support](https://learn.microsoft.com/en-us/copilot/security/support)
 
 </details>
@@ -25,9 +26,12 @@ Define role ownership and least-privilege access boundaries before broad adoptio
 
 | Role | Typical responsibility |
 | --- | --- |
-| Owner | Capacity, plugin controls, environment-level governance |
-| Contributor | Operational use, content execution, and approved configuration tasks |
-| Analyst | Daily investigations, prompts, and workflow execution |
+| Security Copilot owner | Capacity, plugin controls, and workspace governance |
+| Security Copilot contributor | Operational use, prompts, and approved tasks |
+
+Analyst is a job responsibility, not a third Security Copilot role. Platform
+access alone does not grant access to security data: users also need the
+appropriate source-product roles and licenses.
 
 ## Access governance priorities
 

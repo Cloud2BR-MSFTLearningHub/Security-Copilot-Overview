@@ -30,8 +30,8 @@ Follow the correct onboarding track based on your licensing and provisioning sta
 
 | Customer type | Setup path |
 | --- | --- |
-| Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) included customer | Auto-provisioned enablement and guided in-product setup |
-| Non-Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) customer | Manual capacity provisioning and workspace setup |
+| Eligible Microsoft 365 E5 or E7 customer notified of inclusion | Automatic provisioning and guided in-product setup; confirm rollout status and default settings. |
+| Customer without inclusion | Manual capacity provisioning and workspace setup; review charges before purchase. |
 
 ## First-session guidance
 

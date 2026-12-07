@@ -34,7 +34,7 @@ standardized execution quality.
 
 1. Start with analyst-critical scenarios and high repetition tasks.
 2. Codify successful prompts into promptbooks.
-3. Promote stable promptbooks into agent workflows where possible.
+3. Evaluate agents separately for suitable tasks, permissions, approval boundaries, and supported capabilities; a promptbook doesn't automatically become an agent.
 4. Measure quality and tune outputs with real-case feedback.
 
 ## Controls and quality
@@ -42,4 +42,5 @@ standardized execution quality.
 - Require content owner for each promptbook and agent.
 - Version workflow logic and retain change notes.
 - Validate before enabling broad analyst usage.
+- Review generated findings and proposed actions against source evidence; keep human approval for consequential actions.
 - Decommission stale workflows to reduce noise.

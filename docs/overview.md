@@ -48,8 +48,8 @@ Security Copilot implementation in this hub is organized into four tracks:
 
 | Scenario | Setup emphasis |
 | --- | --- |
-| Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) included tenant | Validate auto-provisioning, assign owners, activate workflows |
-| Non-Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) tenant | Provision capacity manually, configure overage strategy |
+| Eligible Microsoft 365 E5 or E7 tenant notified of inclusion | Validate auto-provisioning, default settings, owners, and monthly included capacity |
+| Tenant without inclusion | Provision paid capacity manually and configure an overage strategy |
 | Defender-heavy security operations center | Prioritize embedded incident and threat triage workflows |
 | Multi-product security platform | Govern plugin scope and role boundaries across products |
 
@@ -65,5 +65,5 @@ Security Copilot implementation in this hub is organized into four tracks:
 > A security operations center uses Security Copilot in Microsoft Defender for
 > rapid incident summarization, while identity and endpoint teams use embedded
 > experiences in Microsoft Entra and Microsoft Intune. Capacity, plugin access,
-> and workflow quality are governed centrally, reducing response time and
-> improving consistency across teams.
+> and workflow quality are governed centrally. The team measures whether these
+> workflows improve response time and consistency.
